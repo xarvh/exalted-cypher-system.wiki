@@ -2,3 +2,6 @@
 (here with her cat Charon)
 
 Works for the Walker in Darkness.
+
+Renown for bring a cello virtuoso.
+![](https://66.media.tumblr.com/a9b8eb3ac0668299f2661b46512ec990/tumblr_nocc5zipaX1tod76fo1_500.png)
