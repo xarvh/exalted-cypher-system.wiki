@@ -1,7 +1,9 @@
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722794522714832916/unknown.png)
 
 > Then she came.
+>
 > Dressed in black and in red, cold as the winter yet burning with fire.
+>
 > She told us that the Gods had forsaken us, our names ignored even by the lowest scribes of Heaven.
 > She told us that our masters had forsaken us, our lives either a tool or a nuisance.
 > Then she told us that no God, no Chosen, no king and no priest had right over another man.
