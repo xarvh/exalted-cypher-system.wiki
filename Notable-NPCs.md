@@ -7,7 +7,7 @@ Wants Wolf dead, refers to her in the masculine.
 
 
 
-# Black Blossom, The
+# (The) Black Blossom
 Ex farmers, survivor of a brutal attack by a Guildmaster.
 
 Trained by the Poet into exceedingly effective and well-read anarchist robbers.
@@ -30,7 +30,7 @@ Sorcerer.
 
 
 
-# Exquisite Poet of the Soul-Searing Fire, The
+# (The) Exquisite Poet of the Soul-Searing Fire
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722794522714832916/unknown.png)
 
 > Then she came.
@@ -75,7 +75,7 @@ Friend of Emerald.
 
 
 
-# Great Amon, The
+# (The) Great Amon
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722793341867262013/ct66adC.png)
 
 *Shining Saviour, Most Righteous Counsellor, Mother of Law*
@@ -125,7 +125,7 @@ There is something distinctly animalistic about him: he's hairy and his short, b
 
 
 
-# Mask of Winters, The
+# (The) Mask of Winters
 ![](https://vignette.wikia.nocookie.net/thirdexalt/images/6/6b/Mask_of_Winters.jpg/revision/latest?cb=20141008142550)
 
 The Deathlord known has the Mask of Winters has recently conquered the city of Thorns, to the general horror of everyone alive in Creation.
@@ -140,7 +140,7 @@ An envoy to the White-Maned Lion, associate of Amari
 
 
 # Morning, Choosen of Serenity, "Sexy well-dressed lady"
-![](https://cdn.discordapp.com/attachments/587060202738679808/722794091678793788/unknown.png)
+![](https://cdn.discordapp.com/attachments/669574199425236992/723152720185524254/unknown.png)
 
 She took an interest in the Circle, particularly in Goat.
 
@@ -169,7 +169,7 @@ Killed in Great Forks by the Wyld Hunt.
 
 
 
-# Silent Company, The
+# (The) Silent Company
 A Circle of Five Exalted, expelled from the Wyld Hunt and the Immaculate order for "impiety".
 
 The official records of the Immaculate order mention only petty greed, but the stories about
@@ -179,14 +179,14 @@ not too fazed by "collateral martyrs in the fight against the Anathema", could n
 ### Ragara Idle Wind
 Air Aspect, famed storyteller, large, androgynous
 
-### Mnemon Dying chain
+### Mnemon Dying Chain
 Earth Aspect, thin but very solid, masculine, fights unarmed
 
 ### Ledaal Third Breath
 Water Aspect, obsessed with martial skill, masculine, very handsome
 
-### † Ragara Kolja Fire
-Aspect, seems to like crass jokes, small, covered in scars, feminine
+### † Ragara Kolja
+Fire Aspect, seems to like crass jokes, small, covered in scars, feminine
 
 Killed by Lou.
 
@@ -195,16 +195,14 @@ Wood Aspect, curious, graceful, still, feminine, uses a whip
 
 
 
-# Walker in Darkness, The
-![](https://cdn.discordapp.com/attachments/590510729300279296/698211260688236605/dark_queen_by_iayetta83.png)
-
+# (the) Walker in Darkness
 > The Deathlord is going to be pissed and he's not the fun type because you know... There's a reason they don't call them, dunno, Funlord?
 
 The Poet and the Widow work for him.
 
 
 
-# White-Maned Lion, The, Oatbreaker, The
+# (The) White-Maned Lion, (The) Oatbreaker
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722794229079867532/18270b145b705021ec41826c3424207a.png)
 
 Deathknight under the Mask of Winters.
@@ -213,7 +211,7 @@ Ex-Bride of Ahlat, wants to kill her ex-husband and has the army to do it.
 
 
 
-# Widow of Seven Nations, The
+# (The) Widow of Seven Nations
 ![](https://cdn.discordapp.com/attachments/590510729300279296/698211260688236605/dark_queen_by_iayetta83.png)
 
 Works for the Walker in Darkness.
