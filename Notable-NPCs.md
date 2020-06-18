@@ -12,7 +12,7 @@ Ex farmers, survivor of a brutal attack by a Guildmaster.
 
 Trained by the Poet into exceedingly effective and well-read anarchist robbers.
 
-Use the same colors as Lookshy's 54th Scale special fast-movement unit, black, red-trimmed uniforms and armor
+Use the same colors as Lookshy's 54th Scale special fast-movement unit, black, red-trimmed uniforms and armor.
 
 Second Feather is one of the elders.
 
@@ -24,7 +24,7 @@ Second Feather is one of the elders.
 
 House Cathak Liason with the White-Maned Lion.
 
-Affable, practical, methodical, tidy.
+Well traveled, affable, practical, methodical, tidy.
 
 Sorcerer.
 
@@ -51,7 +51,7 @@ Sorcerer.
 >
 > Then she left, asking only one thing of us: not to worship her.
 
-Patient Tide was Seventh Legion officer (the army of Lookshy).
+Patient Tide was an officer in the Seventh Legion, the army of Lookshy.
 
 Three years ago she came to Great Forks, where someone wanted her dead.
 
@@ -197,7 +197,7 @@ Wood Aspect, curious, graceful, still, feminine, uses a whip
 
 
 
-# (the) Walker in Darkness
+# (The) Walker in Darkness
 > The Deathlord is going to be pissed and he's not the fun type because you know... There's a reason they don't call them, dunno, Funlord?
 
 The Poet and the Widow work for him.
