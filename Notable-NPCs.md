@@ -44,6 +44,8 @@ Currently Harbourhead is under their control.
 
 
 # Cathak Marieke, Dragonlady
+![](https://cdna.artstation.com/p/assets/images/images/011/730/628/large/jsyyy-.jpg)
+
 Fire Aspect.
 
 Collects tribute money in Harbourhead for House Cathak.
@@ -52,7 +54,7 @@ Patient, pragmatic, ambitious.
 
 Her armour is decorated in orichalcum insets with Hesiesh, the Elemental Dragon of Fire, whirling around the whole armor and resting his head on the right pauldron.
 
-Very white skin, deep black hair in a tight bun and eyes and a couple of scars on her face.
+Very white skin, deep black hair and eyes and a couple of scars on her face.
 
 
 
@@ -153,6 +155,8 @@ Her Exaltation seem to have been reincarnated in Stone Goat.
 
 
 # Hundred Leaves
+![](https://cdn.discordapp.com/attachments/669574199425236992/723263949864435712/tumblr_pi2hrnHr1d1rt05vro1_1280.png)
+
 Godblooded owner of the Happy Cobra, a smoke shop in Great Forks' Lower Suk.
 
 She boasts to be the daughter of Toiris, God of Opium himself, but no one believes her.
