@@ -1,0 +1,225 @@
+# Amari
+![](https://cdn.discordapp.com/attachments/587060202738679808/722793807485075527/tumblr_p7ovky0cwz1si41yfo1_1280.png)
+
+Shapeshifter of some sort.
+
+Wants Wolf dead, refers to her in the masculine.
+
+
+
+# Black Blossom, The
+Ex farmers, survivor of a brutal attack by a Guildmaster.
+
+Trained by the Poet into exceedingly effective and well-read anarchist robbers.
+
+Use the same colors as Lookshy's 54th Scale special fast-movement unit, black, red-trimmed uniforms and armor
+
+Second Feather is one of the elders.
+
+
+
+# Cathak Nehir
+
+![](https://cdna.artstation.com/p/assets/images/images/006/855/356/large/sangre-verde-plague-small.jpg)
+
+House Cathak Liason with the White-Maned Lion.
+
+Affable, practical, methodical, tidy.
+
+Sorcerer.
+
+
+
+# Exquisite Poet of the Soul-Searing Fire, The
+![](https://cdn.discordapp.com/attachments/587060202738679808/722794522714832916/unknown.png)
+
+> Then she came.
+>
+> Dressed in black and in red, cold as the winter yet burning with fire.
+>
+> She told us that the Gods had forsaken us, our names ignored even by the lowest scribes of Heaven.
+>
+> She told us that our masters had forsaken us, our lives either a tool or a nuisance.
+>
+> Then she told us that no God, no Chosen, no king and no priest had right over another man.
+>
+> And suddenly we found her fire burning inside us.
+>
+> She taught us the ways of the soldier as her tool of freedom.
+>
+> She taught us that our lives are ours and no one else's, not even hers.
+>
+> Then she left, asking only one thing of us: not to worship her.
+
+Patient Tide was an officerof Lookshy.
+
+Three years ago she came to Great Forks, where someone wanted her dead.
+
+On on her way back to Nexus, Patient Tide disappeared and a Deathknight appeared, subsequently creating a lot of problems for the Council of Entities in Nexus.
+
+The Deathlord known as Walker in Darkness claims her loyalty.
+
+
+
+# Four Fingers
+A sailor-for-hire, veteran of the last war between Lookshy and the Realm, has decided he wants a quiet life.
+
+
+
+# Grandma Ana
+Herbalist.
+
+Currently running one of the few clean inns in Heavenly Respite.
+
+Friend of Emerald.
+
+
+
+# Great Amon, The
+![](https://cdn.discordapp.com/attachments/587060202738679808/722793341867262013/ct66adC.png)
+
+*Shining Saviour, Most Righteous Counsellor, Mother of Law*
+
+A Solar Exalted of old who died at the hand of the Dragon Blooded, killing many of them in the process.
+
+Her Exaltation seem to have been reincarnated in Stone Goat.
+
+
+
+# Hundred Leaves
+Godblooded owner of the Happy Cobra, a smoke shop in Great Forks' Lower Suk.
+
+She boasts to be the daughter of Toiris, God of Opium himself, but no one believes her.
+
+
+
+# Kao
+An ex-mercenary and Fanglady of the recovering Great Forks army, friend of Emerald.
+
+
+
+# Koro
+![](https://i.pinimg.com/originals/44/30/48/443048bcd08bf467a60cecf79508a7ce.jpg)
+
+God of the Koro river, wannabe social climber, "looks like a human whose muscles are made of flowing water, that can be seen under his skin".
+
+
+
+# Lou / Lei
+
+> That squirrel... That squirrel is an asshole.
+
+A shapeshifting Anathema with a silver, round Mark, seems to have a crush of sort on Emerald.
+
+He seems to like sex a lot, or at least talking about it.
+
+He seems to use two different names depending on which gender he is, but otherwise identifies as male.
+
+Silvery tattoos covering the ripped arms and bare chest.
+
+Dressed only with wide leather pants, not unlike some barbarian tribes of the South.
+
+Hanging from his back is a massively oversized chopping sword, it's as tall as he is and obviously made of styrofoam, how does he even carry that thing?
+
+There is something distinctly animalistic about him: he's hairy and his short, black mohawk goes down all the way between the shoulders and.. Are those long canines?
+
+
+
+# Mask of Winters, The
+![](https://vignette.wikia.nocookie.net/thirdexalt/images/6/6b/Mask_of_Winters.jpg/revision/latest?cb=20141008142550)
+
+The Deathlord known has the Mask of Winters has recently conquered the city of Thorns, to the general horror of everyone alive in Creation.
+
+The White-Maned Lion works for him.
+
+
+
+# Mako
+An envoy to the White-Maned Lion, associate of Amari
+
+
+
+# Morning, Choosen of Serenity, "Sexy well-dressed lady"
+![](https://cdn.discordapp.com/attachments/587060202738679808/722794091678793788/unknown.png)
+
+She took an interest in the Circle, particularly in Goat.
+
+
+
+# Peaceful Fist
+Young and idealistic Immaculate monk, "in his early 30ies, with the deep black skin typical of the West, slender and thin".
+
+
+
+# † Sesus Tay
+![](https://i.pinimg.com/originals/87/60/aa/8760aab9f302284fff30c480c2bc1d77.jpg)
+
+Strong as she is, Tay looks like an old woman, her pale skin covered in the scars of her military past and the wrinkles of time.
+
+By the stories she (rarely) tells, she must be at least 200 years old, which makes her older than most Exalts.
+She moves slowly up to the moment when she needs to move fast, at which point she moves REALLY fast.
+Grumpy and defensive, she is the most patient person you have ever met, a pillar of stability in a chaotic existance.
+
+She lives the life of a retired soldier in a small villa, and never leaves it without Truth, a beautifully carved, massive Daiklave made of white jade.
+
+Her only interests seem to be the education of her adoptive children and smoking the pipe.
+Sesus is one of the most powerful families of the Realm, but Tay seems to have forsaken the family name and its privileges, and goes on simply by "Tay".
+
+Killed in Great Forks by the Wyld Hunt.
+
+
+
+# Silent Company, The
+A Circle of Five Exalted, expelled from the Wyld Hunt and the Immaculate order for "impiety".
+
+The official records of the Immaculate order mention only petty greed, but the stories about
+them all tell about such a vicious disregard for human life that even the Wyld Hunt, usually
+not too fazed by "collateral martyrs in the fight against the Anathema", could not tolerate them.
+
+### Ragara Idle Wind
+Air Aspect, famed storyteller, large, androgynous
+
+### Mnemon Dying chain
+Earth Aspect, thin but very solid, masculine, fights unarmed
+
+### Ledaal Third Breath
+Water Aspect, obsessed with martial skill, masculine, very handsome
+
+### † Ragara Kolja Fire
+Aspect, seems to like crass jokes, small, covered in scars, feminine
+
+Killed by Lou.
+
+### Cynis Soira
+Wood Aspect, curious, graceful, still, feminine, uses a whip
+
+
+
+# Walker in Darkness, The
+![](https://cdn.discordapp.com/attachments/590510729300279296/698211260688236605/dark_queen_by_iayetta83.png)
+
+> The Deathlord is going to be pissed and he's not the fun type because you know... There's a reason they don't call them, dunno, Funlord?
+
+The Poet and the Widow work for him.
+
+
+
+# White-Maned Lion, The, Oatbreaker, The
+![](https://cdn.discordapp.com/attachments/587060202738679808/722794229079867532/18270b145b705021ec41826c3424207a.png)
+
+Deathknight under the Mask of Winters.
+
+Ex-Bride of Ahlat, wants to kill her ex-husband and has the army to do it.
+
+
+
+# Widow of Seven Nations, The
+![](https://cdn.discordapp.com/attachments/590510729300279296/698211260688236605/dark_queen_by_iayetta83.png)
+
+Works for the Walker in Darkness.
+
+The cat's name is Charon.
+
+Also known for being a virtuoso of the undead cello.
+
+![](https://66.media.tumblr.com/a9b8eb3ac0668299f2661b46512ec990/tumblr_nocc5zipaX1tod76fo1_500.png)
