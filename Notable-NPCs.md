@@ -51,13 +51,15 @@ Sorcerer.
 >
 > Then she left, asking only one thing of us: not to worship her.
 
-Patient Tide was an officerof Lookshy.
+Patient Tide was Seventh Legion officer (the army of Lookshy).
 
 Three years ago she came to Great Forks, where someone wanted her dead.
 
-On on her way back to Nexus, Patient Tide disappeared and a Deathknight appeared, subsequently creating a lot of problems for the Council of Entities in Nexus.
+On on her way back to Nexus, Patient Tide disappeared and a Deathknight appeared.
 
-The Deathlord known as Walker in Darkness claims her loyalty.
+The Deathknight, known as The Exquisite Poet of the Soul-Searing Fire, trained the Black Blossom then moved to Nexus, where she created a lot of problems for the Council of Entities.
+
+The Walker in Darkness claims her loyalty.
 
 
 
