@@ -1,3 +1,19 @@
+# Adejumoke Koledowo Adejobi
+Hapless Harborean scholar.
+
+Proud Harborean, marked as a slave.
+
+Reddish skin, brown eyes, dark blonde hair, thin and sad.
+
+
+
+# Alayo Tribe
+A nomadic tribe of the deep Harborean south.
+
+They ditched the traditional cult of Ahlat to worship the White-Maned Lion.
+
+
+
 # Amari
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722793807485075527/tumblr_p7ovky0cwz1si41yfo1_1280.png)
 
@@ -18,15 +34,63 @@ Second Feather is one of the elders.
 
 
 
-# Cathak Nehir
+# Cathak (Great House)
+One of the most powerful Great Houses of the Realm.
 
+They have a fame for military prowess, purity of blood and piety.
+
+Currently Harbourhead is under their control.
+
+
+
+# Cathak Marieke, Dragonlady
+Fire Aspect.
+
+Collects tribute money in Harbourhead for House Cathak.
+
+Patient, pragmatic, ambitious.
+
+Her armour is decorated in orichalcum insets with Hesiesh, the Elemental Dragon of Fire, whirling around the whole armor and resting his head on the right pauldron.
+
+Very white skin, deep black hair in a tight bun and eyes and a couple of scars on her face.
+
+
+
+# Cathak Nehir
 ![](https://cdna.artstation.com/p/assets/images/images/006/855/356/large/sangre-verde-plague-small.jpg)
+
+Water Aspect.
 
 House Cathak Liason with the White-Maned Lion.
 
 Well traveled, affable, practical, methodical, tidy.
 
 Sorcerer.
+
+
+
+# Cathak Saria
+Fire Aspect.
+
+Nephew of Marike.
+
+She looks about 16, her curly hair is red with streaks of orange, somehow arranged in an unruly bun.
+
+Young and brash.
+
+
+
+# Council of Entities
+The governing body of Nexus.
+
+Their main concern is to funnel money from the city into their personal treasures.
+
+The newest member is Idle Wind.
+
+
+
+# (The) Emissary
+A mysterious figure who grisly enacts the laws of Nexus.
 
 
 
@@ -152,6 +216,9 @@ She took an interest in the Circle, particularly in Goat.
 Young and idealistic Immaculate monk, "in his early 30ies, with the deep black skin typical of the West, slender and thin".
 
 
+# † Sesus Nerre
+An agent of the Masked Council, committed suicide after Wolf caught him spying on the Circle.
+
 
 # † Sesus Tay
 ![](https://i.pinimg.com/originals/87/60/aa/8760aab9f302284fff30c480c2bc1d77.jpg)
@@ -210,6 +277,12 @@ The Poet and the Widow work for him.
 Deathknight under the Mask of Winters.
 
 Ex-Bride of Ahlat, wants to kill her ex-husband and has the army to do it.
+
+Short, old woman in her 90ies, wrinkled but still solid.
+
+Huge scar crossing her right eye.
+
+Titular mane of white fuzzy hair.
 
 
 
