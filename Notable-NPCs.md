@@ -1,9 +1,8 @@
 # Adejumoke Koledowo Adejobi
+![](https://cdn.discordapp.com/attachments/669574199425236992/723545823836766248/d6463c3-86ba5aa1-bd6e-4ac8-a920-1cfbe8b7d5b6.png)
 Hapless Harborean scholar.
 
 Proud Harborean, marked as a slave.
-
-Reddish skin, brown eyes, dark blonde hair, thin and sad.
 
 
 
@@ -164,6 +163,7 @@ She boasts to be the daughter of Toiris, God of Opium himself, but no one believ
 
 
 # Kao
+![](https://i.imgur.com/3PQH4bh.jpeg)
 An ex-mercenary and Fanglady of the recovering Great Forks army, friend of Emerald.
 
 
