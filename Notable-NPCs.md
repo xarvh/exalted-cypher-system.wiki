@@ -6,6 +6,17 @@ Proud Harborean, marked as a slave.
 
 
 
+# Agatha
+![](https://pbs.twimg.com/media/CF9R7cAUgAAP1j6?format=jpg&name=small)
+
+Solar of the First Age, secretive and relatively unknown outside of her eponymous Library.
+
+Arguably the greatest Genesist that Creation has ever known.
+
+Her Exaltation is currently reincarnated in Emerald.
+
+
+
 # Alayo Tribe
 A nomadic tribe of the deep Harborean south.
 
@@ -66,7 +77,7 @@ Water Aspect.
 
 House Cathak Liason with the White-Maned Lion.
 
-Well traveled, affable, practical, methodical, tidy.
+Well traveled, affable, practical, tidy.
 
 Sorcerer.
 
@@ -81,7 +92,7 @@ Fire Aspect.
 
 Nephew of Marike.
 
-Young and brash.
+Young and impulsive.
 
 
 
@@ -96,6 +107,8 @@ The newest member is Idle Wind.
 
 # (The) Emissary
 A mysterious figure who grisly enacts the laws of Nexus.
+
+Killed by Wolf, then somehow reappeared.
 
 
 
@@ -166,16 +179,19 @@ She boasts to be the daughter of Toiris, God of Opium himself, but no one believ
 
 
 
-# Kao
+# Kao, Fanglady
 ![](https://i.imgur.com/3PQH4bh.jpeg)
-An ex-mercenary and Fanglady of the recovering Great Forks army, friend of Emerald.
+
+An ex-mercenary and now Fanglady of the recovering Great Forks army, friend of Emerald.
 
 
 
 # Koro
-![](https://i.pinimg.com/originals/44/30/48/443048bcd08bf467a60cecf79508a7ce.jpg)
+![](https://i.pinimg.com/564x/f9/c7/ea/f9c7eaa4f1b683319ec5c0e0f433851e.jpg)
 
 God of the Koro river, wannabe social climber, "looks like a human whose muscles are made of flowing water, that can be seen under his skin".
+
+Doesn't like the Circle.
 
 
 
@@ -224,8 +240,10 @@ She took an interest in the Circle, particularly in Goat.
 Young and idealistic Immaculate monk, "in his early 30ies, with the deep black skin typical of the West, slender and thin".
 
 
+
 # † Sesus Nerre
 An agent of the Masked Council, committed suicide after Wolf caught him spying on the Circle.
+
 
 
 # † Sesus Tay
