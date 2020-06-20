@@ -55,6 +55,8 @@ Her armour is decorated in orichalcum insets with Hesiesh, the Elemental Dragon 
 
 Very white skin, deep black hair and eyes and a couple of scars on her face.
 
+Wolf stole her fighting chain, Eye of the Abyss
+
 
 
 # Cathak Nehir
@@ -68,14 +70,16 @@ Well traveled, affable, practical, methodical, tidy.
 
 Sorcerer.
 
+Knows about the Agathean Library.
+
 
 
 # Cathak Saria
+![](https://i.pinimg.com/564x/e3/28/3c/e3283cbd34a4072cbd23c607a0fb87b4.jpg)
+
 Fire Aspect.
 
 Nephew of Marike.
-
-She looks about 16, her curly hair is red with streaks of orange, somehow arranged in an unruly bun.
 
 Young and brash.
 
