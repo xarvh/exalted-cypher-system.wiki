@@ -1,1 +1,2 @@
-Welcome to the exalted-cypher-system wiki!
+![](https://i.imgur.com/JD36YlI.jpg)
+
