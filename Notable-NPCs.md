@@ -272,21 +272,27 @@ them all tell about such a vicious disregard for human life that even the Wyld H
 not too fazed by "collateral martyrs in the fight against the Anathema", could not tolerate them.
 
 ### Ragara Idle Wind
-Air Aspect, famed storyteller, large, androgynous
+![](https://i.pinimg.com/564x/6e/64/fe/6e64fefbca5e78691c6a80019f4f6557.jpg)
+
+Air Aspect, famed storyteller, large, androgynous.
 
 ### Mnemon Dying Chain
-Earth Aspect, thin but very solid, masculine, fights unarmed
+Earth Aspect, thin but very solid, masculine, fights unarmed.
 
 ### Ledaal Third Breath
-Water Aspect, obsessed with martial skill, masculine, very handsome
+![](https://i.pinimg.com/564x/4e/f3/37/4ef3379c58a0d87ca56e53b50f120ac5.jpg)
+
+Water Aspect, obsessed with martial skill.
 
 ### † Ragara Kolja
-Fire Aspect, seems to like crass jokes, small, covered in scars, feminine
+Fire Aspect, seems to like crass jokes, small, covered in scars, feminine.
 
 Killed by Lou.
 
 ### Cynis Soira
-Wood Aspect, curious, graceful, still, feminine, uses a whip
+![](https://66.media.tumblr.com/ddf15f93c59bdae11d1fbcedfe3f6412/tumblr_n42nuua7ye1tnzn5zo6_1280.jpg)
+
+Wood Aspect, curious, graceful, still, feminine, seems to use a wide variety of weapons.
 
 
 
