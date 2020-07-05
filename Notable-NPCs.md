@@ -6,7 +6,7 @@ Proud Harborean, marked as a slave.
 
 
 
-# Agatha
+# † Agatha
 ![](https://pbs.twimg.com/media/CF9R7cAUgAAP1j6?format=jpg&name=small)
 
 Solar of the First Age, secretive and relatively unknown outside of her eponymous Library.
@@ -159,7 +159,7 @@ Friend of Emerald.
 
 
 
-# (The) Great Amon
+# † (The) Great Amon
 ![](https://cdn.discordapp.com/attachments/587060202738679808/722793341867262013/ct66adC.png)
 
 *Shining Saviour, Most Righteous Counsellor, Mother of Law*
@@ -313,7 +313,7 @@ Titular mane of white fuzzy hair.
 
 
 # (The) Widow of Seven Nations
-![](https://cdn.discordapp.com/attachments/590510729300279296/698211260688236605/dark_queen_by_iayetta83.png)
+![](https://i.pinimg.com/originals/2d/0f/fc/2d0ffc7813f15f16e2b714c24f021e31.jpg)
 
 Works for the Walker in Darkness.
 
