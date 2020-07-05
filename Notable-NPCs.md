@@ -25,7 +25,7 @@ They ditched the traditional cult of Ahlat to worship the White-Maned Lion.
 
 
 # Amari
-![](https://cdn.discordapp.com/attachments/587060202738679808/722793807485075527/tumblr_p7ovky0cwz1si41yfo1_1280.png)
+![](https://i.pinimg.com/564x/45/9f/f2/459ff271ebdcb65e7434509820a94799.jpg)
 
 Shapeshifter of some sort.
 
@@ -271,25 +271,30 @@ The official records of the Immaculate order mention only petty greed, but the s
 them all tell about such a vicious disregard for human life that even the Wyld Hunt, usually
 not too fazed by "collateral martyrs in the fight against the Anathema", could not tolerate them.
 
+
 ### Ragara Idle Wind
 ![](https://i.pinimg.com/564x/6e/64/fe/6e64fefbca5e78691c6a80019f4f6557.jpg)
 
-Air Aspect, famed storyteller, large, androgynous.
+Air Aspect, famed storyteller, recently became a member of the Council of Entities of Nexus.
+
 
 ### Mnemon Dying Chain
 Earth Aspect, thin but very solid, masculine, fights unarmed.
+
 
 ### Ledaal Third Breath
 ![](https://i.pinimg.com/564x/4e/f3/37/4ef3379c58a0d87ca56e53b50f120ac5.jpg)
 
 Water Aspect, obsessed with martial skill.
 
+
 ### † Ragara Kolja
 Fire Aspect, seems to like crass jokes, small, covered in scars, feminine.
 
 Killed by Lou.
 
-### Cynis Soira
+
+### Cynis Samya
 ![](https://66.media.tumblr.com/ddf15f93c59bdae11d1fbcedfe3f6412/tumblr_n42nuua7ye1tnzn5zo6_1280.jpg)
 
 Wood Aspect, curious, graceful, still, feminine, seems to use a wide variety of weapons.
