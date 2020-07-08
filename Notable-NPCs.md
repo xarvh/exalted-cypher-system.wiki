@@ -1,5 +1,6 @@
 # Adejumoke Koledowo Adejobi
 ![](https://cdn.discordapp.com/attachments/669574199425236992/723545823836766248/d6463c3-86ba5aa1-bd6e-4ac8-a920-1cfbe8b7d5b6.png)
+
 Hapless Harborean scholar.
 
 Proud Harborean, marked as a slave.
@@ -196,6 +197,7 @@ Doesn't like the Circle.
 
 
 # Lou / Lei
+![](https://i.pinimg.com/564x/76/51/69/765169ce74297646ff43a37cb58d0ae3.jpg)
 
 > That squirrel... That squirrel is an asshole.
 
@@ -279,7 +281,9 @@ Air Aspect, famed storyteller, recently became a member of the Council of Entiti
 
 
 ### Mnemon Dying Chain
-Earth Aspect, thin but very solid, masculine, fights unarmed.
+![](https://i.pinimg.com/564x/39/ad/be/39adbed45b8409af20e0a9056dbc908b.jpg)
+
+Earth Aspect. Doesn't like to laugh.
 
 
 ### Ledaal Third Breath
@@ -295,9 +299,9 @@ Killed by Lou.
 
 
 ### Cynis Samya
-![](https://66.media.tumblr.com/ddf15f93c59bdae11d1fbcedfe3f6412/tumblr_n42nuua7ye1tnzn5zo6_1280.jpg)
+![](https://i.pinimg.com/564x/7c/fe/81/7cfe8104b1df7cd57b100fd3b11cc766.jpg)
 
-Wood Aspect, curious, graceful, still, feminine, seems to use a wide variety of weapons.
+Wood Aspect. Weird, in a vicious way.
 
 
 
