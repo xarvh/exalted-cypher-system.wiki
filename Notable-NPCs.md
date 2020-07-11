@@ -243,6 +243,21 @@ Young and idealistic Immaculate monk, "in his early 30ies, with the deep black s
 
 
 
+# The Three of Great Forks
+
+### Weaver of Dreams
+![](https://i.pinimg.com/564x/bc/46/b8/bc46b870fed19c33f29f8f63bb7ee116.jpg)
+
+### Spinner of Glorious Tales
+![](https://i.pinimg.com/564x/2a/ce/30/2ace301b83313826e2445f604587a601.jpg)
+
+
+
+# Toiris, God of Opium
+![](https://i.pinimg.com/564x/13/fc/e7/13fce7934d72b0a0b9ee6a11a1a49e40.jpg)
+
+
+
 # † Sesus Nerre
 An agent of the Masked Council, committed suicide after Wolf caught him spying on the Circle.
 
